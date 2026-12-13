@@ -325,8 +325,6 @@ void setupWebServer(AsyncWebServer *server){
         request->send(response);
     });
 
-
-
     server->on("/set_reference_pressure/*", HTTP_GET, [](AsyncWebServerRequest *request)
     {
         String url = request->url();
